@@ -1,0 +1,26 @@
+.lista {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.tarjeta {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  min-width: 180px;
+}
+
+.tarjeta h3 { margin: 0 0 4px; }
+.tarjeta p  { margin: 0; color: #666; }
+
+.tarjeta img {
+  display: block;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 0 10px;
+}
+
+.tarjeta h3 span { margin-left: 4px; }
